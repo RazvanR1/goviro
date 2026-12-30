@@ -1,11 +1,11 @@
 {
- "cod": 39,
- "nume": "4.6",
- "fisier": "goviro-4.6.apk",
+ "cod": 40,
+ "nume": "4.7",
+ "fisier": "goviro-4.7.apk",
  "mb": 20,
  "nou": {
-  "ro": "Turele din ceasul Garmin vin singure din Garmin Connect, cu hartă, puls și pași. Le legi din Eu, „Servicii legate”.",
-  "en": "Rides from your Garmin watch come in from Garmin Connect on their own, with map, heart rate and steps. Link it from Me, “Connected services”.",
-  "hu": "A Garmin óra túrái maguktól megérkeznek a Garmin Connectből, térképpel, pulzussal és lépésekkel. Összekapcsolás: Én, „Kapcsolt szolgáltatások”."
+  "ro": "Alertă la căzătură: dacă pici și nu răspunzi, pleacă un SMS cu locul tău. Poți semnala gropi, câini, lucrări și alte probleme de pe drum. Versiunile noi se anunță și cu aplicația închisă.",
+  "en": "Fall alert: if you fall and don’t respond, your location goes out by SMS. You can report potholes, dogs, roadworks and other problems on the road. New versions are announced even with the app closed.",
+  "hu": "Esésriasztás: ha elesel és nem válaszolsz, SMS-ben megy el a helyed. Jelezhetsz kátyút, kutyát, útépítést és más problémát az úton. Az új verziókról zárt alkalmazásnál is értesítést kapsz."
  }
 }
