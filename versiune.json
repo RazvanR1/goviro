@@ -1,0 +1,11 @@
+{
+ "cod": 37,
+ "nume": "4.4",
+ "fisier": "goviro-4.4.apk",
+ "mb": 20,
+ "nou": {
+  "ro": "Goviro anunță singur versiunile noi, iar hărțile se descarcă direct din aplicație.",
+  "en": "Goviro now tells you about new versions, and maps can be downloaded from the app.",
+  "hu": "A Goviro mostantól szól az új verziókról, a térképek pedig az alkalmazásból letölthetők."
+ }
+}
