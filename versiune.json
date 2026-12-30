@@ -1,11 +1,11 @@
 {
- "cod": 40,
- "nume": "4.7",
- "fisier": "goviro-4.7.apk",
+ "cod": 41,
+ "nume": "4.8",
+ "fisier": "goviro-4.8.apk",
  "mb": 20,
  "nou": {
-  "ro": "Alertă la căzătură: dacă pici și nu răspunzi, pleacă un SMS cu locul tău. Poți semnala gropi, câini, lucrări și alte probleme de pe drum. Versiunile noi se anunță și cu aplicația închisă.",
-  "en": "Fall alert: if you fall and don’t respond, your location goes out by SMS. You can report potholes, dogs, roadworks and other problems on the road. New versions are announced even with the app closed.",
-  "hu": "Esésriasztás: ha elesel és nem válaszolsz, SMS-ben megy el a helyed. Jelezhetsz kátyút, kutyát, útépítést és más problémát az úton. Az új verziókról zárt alkalmazásnál is értesítést kapsz."
+  "ro": "Tura după vânt: „Propune-mi o tură” îți spune când și încotro să pleci, ca la întoarcere să ai vântul în spate și să nu te prindă ploaia. Alegi ziua și ora, iar turele se schimbă după prognoză.",
+  "en": "Rides by the wind: “Suggest a ride” tells you when and which way to go, so you have a tailwind on the way back and stay out of the rain. Pick the day and hour, and the rides change with the forecast.",
+  "hu": "Túra a szél szerint: a túrajavaslat megmondja, mikor és merre indulj, hogy visszafelé hátszeled legyen, és ne ázz meg. Válaszd ki a napot és az órát, a túrák az előrejelzéshez igazodnak."
  }
 }
