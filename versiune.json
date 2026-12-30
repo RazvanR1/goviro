@@ -1,11 +1,11 @@
 {
- "cod": 41,
- "nume": "4.8",
- "fisier": "goviro-4.8.apk",
+ "cod": 42,
+ "nume": "4.9",
+ "fisier": "goviro-4.9.apk",
  "mb": 20,
  "nou": {
-  "ro": "Tura după vânt: „Propune-mi o tură” îți spune când și încotro să pleci, ca la întoarcere să ai vântul în spate și să nu te prindă ploaia. Alegi ziua și ora, iar turele se schimbă după prognoză.",
-  "en": "Rides by the wind: “Suggest a ride” tells you when and which way to go, so you have a tailwind on the way back and stay out of the rain. Pick the day and hour, and the rides change with the forecast.",
-  "hu": "Túra a szél szerint: a túrajavaslat megmondja, mikor és merre indulj, hogy visszafelé hátszeled legyen, és ne ázz meg. Válaszd ki a napot és az órát, a túrák az előrejelzéshez igazodnak."
+  "ro": "Fără funcții noi, doar reparații. „Mai mult” are acum 7 grupuri scurte. Pagina „Ceas și puls” merge din nou, tura rămâne înregistrată și când telefonul e plin, iar Goviro lucrează mai puțin cu ecranul închis.",
+  "en": "No new features, only fixes. “More” now has 7 short groups. The “Watch and heart rate” page works again, your ride is kept even when the phone is full, and Goviro does less work with the screen off.",
+  "hu": "Nincs új funkció, csak javítások. A „Továbbiak” most 7 rövid csoportból áll. Az „Óra és pulzus” oldal újra működik, a túra akkor is megmarad, ha a telefon megtelt, és kikapcsolt képernyőnél a Goviro kevesebbet dolgozik."
  }
 }
