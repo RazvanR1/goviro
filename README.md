@@ -5,7 +5,7 @@
 
 Aplicație Android pentru bicicletă, alergare și mers: piste de biciclete, trasee, navigație cu GPS și înregistrarea turelor, cu hărți care merg și fără internet. În română, engleză și maghiară.
 
-## [⬇ Descarcă Goviro 4.5](https://github.com/RazvanR1/goviro/raw/main/goviro-4.5.apk) (20 MB)
+## [⬇ Descarcă Goviro 4.6](https://github.com/RazvanR1/goviro/raw/main/goviro-4.6.apk) (20 MB)
 
 ![Goviro: harta, o alergare în desfășurare și hărțile](poze/goviro.jpg)
 

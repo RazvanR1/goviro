@@ -1,11 +1,11 @@
 {
- "cod": 38,
- "nume": "4.5",
- "fisier": "goviro-4.5.apk",
+ "cod": 39,
+ "nume": "4.6",
+ "fisier": "goviro-4.6.apk",
  "mb": 20,
  "nou": {
-  "ro": "Goviro nu se mai închide când Android oprește pagina cu ecranul blocat. Traseul se salvează imediat ce oprești tura, iar turele fără traseu îl pot primi dintr-un fișier.",
-  "en": "Goviro no longer closes when Android stops the page while the screen is locked. The route is saved as soon as you stop, and rides without a route can get one from a file.",
-  "hu": "A Goviro már nem záródik be, ha az Android zárolt képernyőnél leállítja az oldalt. Az útvonal a túra leállításakor azonnal mentődik, és az útvonal nélküli túrák fájlból megkaphatják."
+  "ro": "Turele din ceasul Garmin vin singure din Garmin Connect, cu hartă, puls și pași. Le legi din Eu, „Servicii legate”.",
+  "en": "Rides from your Garmin watch come in from Garmin Connect on their own, with map, heart rate and steps. Link it from Me, “Connected services”.",
+  "hu": "A Garmin óra túrái maguktól megérkeznek a Garmin Connectből, térképpel, pulzussal és lépésekkel. Összekapcsolás: Én, „Kapcsolt szolgáltatások”."
  }
 }
