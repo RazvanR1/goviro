@@ -1,11 +1,11 @@
 {
- "cod": 37,
- "nume": "4.4",
- "fisier": "goviro-4.4.apk",
+ "cod": 38,
+ "nume": "4.5",
+ "fisier": "goviro-4.5.apk",
  "mb": 20,
  "nou": {
-  "ro": "Goviro anunță singur versiunile noi, iar hărțile se descarcă direct din aplicație.",
-  "en": "Goviro now tells you about new versions, and maps can be downloaded from the app.",
-  "hu": "A Goviro mostantól szól az új verziókról, a térképek pedig az alkalmazásból letölthetők."
+  "ro": "Goviro nu se mai închide când Android oprește pagina cu ecranul blocat. Traseul se salvează imediat ce oprești tura, iar turele fără traseu îl pot primi dintr-un fișier.",
+  "en": "Goviro no longer closes when Android stops the page while the screen is locked. The route is saved as soon as you stop, and rides without a route can get one from a file.",
+  "hu": "A Goviro már nem záródik be, ha az Android zárolt képernyőnél leállítja az oldalt. Az útvonal a túra leállításakor azonnal mentődik, és az útvonal nélküli túrák fájlból megkaphatják."
  }
 }
