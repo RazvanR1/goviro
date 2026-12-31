@@ -1,11 +1,11 @@
 {
- "cod": 44,
- "nume": "5.1",
- "fisier": "goviro-5.1.apk",
+ "cod": 45,
+ "nume": "5.2",
+ "fisier": "goviro-5.2.apk",
  "mb": 20,
  "nou": {
-  "ro": "Mesaje în tura în grup: butoane gata scrise, ca „Așteptați-mă” sau „Am pană”, ori text scris de tine. Vocea le citește celorlalți, și cu ecranul blocat. Tura după vânt spune acum și de câțiva stropi.",
-  "en": "Messages in group rides: ready-made buttons such as “Wait for me” or “I have a flat tyre”, or your own text. The voice reads them to the others, even with the screen locked. The wind-based ride now also mentions a few drops of rain.",
-  "hu": "Üzenetek a csoportos túrában: kész gombok, például „Várjatok meg” vagy „Defektet kaptam”, vagy saját szöveg. A hang felolvassa a többieknek, zárolt képernyőnél is. A szél szerinti túra már a néhány csepp esőt is jelzi."
+  "ro": "„Am pană”: pașii pentru schimbat camera sau pus un petic, și fără internet, plus cel mai apropiat service de biciclete, cu telefon și drum. „Plan până la 100 km”: ture pe săptămâni, care se potrivesc după cât mergi și cât timp ai.",
+  "en": "“I have a flat tyre”: steps to change the tube or patch it, even offline, plus the nearest bike shop with phone number and route. “Plan to ride 100 km”: weekly rides that adapt to how much you ride and the time you have.",
+  "hu": "„Defektet kaptam”: a belsőcsere és a foltozás lépései internet nélkül is, és a legközelebbi kerékpárszerviz telefonnal és útvonallal. „Terv 100 km-ig”: heti túrák, amelyek ahhoz igazodnak, mennyit tekersz és mennyi időd van."
  }
 }
