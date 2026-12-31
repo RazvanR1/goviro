@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goviro, harta pistelor de biciclete</title>
+<meta name="description" content="Goviro e o aplicație Android gratuită pentru bicicletă, alergare și mers, cu hărți din toată România care merg și fără internet.">
+<meta property="og:type" content="website"><meta property="og:title" content="Goviro, harta pistelor de biciclete"><meta property="og:description" content="Goviro e o aplicație Android gratuită pentru bicicletă, alergare și mers, cu hărți din toată România care merg și fără internet.">
+<meta property="og:image" content="https://razvanr1.github.io/goviro/img/trimis.jpg"><meta property="og:url" content="https://razvanr1.github.io/goviro/">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0f210b">
+<link rel="icon" href="img/semn.png"><link rel="apple-touch-icon" href="img/semn.png">
+<link rel="alternate" hreflang="ro" href="https://razvanr1.github.io/goviro/"><link rel="alternate" hreflang="en" href="https://razvanr1.github.io/goviro/en/"><link rel="alternate" hreflang="hu" href="https://razvanr1.github.io/goviro/hu/">
+<script>try{const a=localStorage.getItem('goviro-limba'),n=(navigator.language||'ro').slice(0,2),x=a||(n==='ro'||n==='hu'?n:'en');if(x!=='ro')location.replace(x+'/')}catch{}</script>
+<style>
+@font-face{font-family:Overpass;src:url(fonturi/overpass-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+2113}
+@font-face{font-family:Overpass;src:url(fonturi/overpass-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1a10);--ink:light-dark(#17231a,#eef3ea);--slab:light-dark(#4c5a4f,#b3c0b2);--salvie:light-dark(#e3e9dd,#1d2c1f);--linie:light-dark(#d3dccd,#304232);--rosu:#c4351d;--galben:#ffc93c;--noapte:#0f210b;--verde:#2b7430}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol,ul{margin:0;padding:0}h1,h2{font-weight:800;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,58px)}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:19px;line-height:1.25;font-weight:750}
+a{color:inherit}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--galben);outline-offset:3px}
+.band{padding-inline:max(5vw,20px)}.in{max-width:1180px;margin:auto}
+.erou{position:relative;color:#fff;background:#0f210b;min-height:min(100svh,860px);display:flex;flex-direction:column;isolation:isolate;overflow:hidden}
+.erou picture{position:absolute;inset:27% 0 -27%;z-index:-2}.erou picture img{width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.erou::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0b1a08 0,#0b1a08 28%,#0b1a08d9 52%,#0b1a0800 72%)}
+.sus{display:flex;align-items:center;gap:10px;padding-block:18px;font-weight:800;font-size:22px}
+.sus img{width:36px;height:36px;border-radius:9px}.sus nav{margin-left:auto;display:flex;font-size:16px;font-weight:650}
+.sus nav a{min-width:44px;min-height:44px;display:grid;place-items:center;text-decoration:none;border-radius:10px}.sus nav a[aria-current]{background:#ffffff2b}
+.mesaj{padding-top:clamp(12px,4vh,40px);display:grid;gap:16px;justify-items:start;max-width:620px}
+.mesaj p{font-size:18px;max-width:32em}.mesaj small{font-size:15px}
+.but{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 24px;border-radius:16px;font:750 18px/1.2 Overpass,system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--galben);color:#17231a}
+.but svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.but.al{background:var(--rosu);color:#fff}.but.st{background:var(--salvie);color:var(--ink)}
+.camp{overflow:hidden}.camp .in{display:grid;gap:36px;padding-top:56px}
+.camp .t{display:grid;gap:14px;align-content:center;max-width:34em}.camp p{font-size:18px}
+.tel{width:min(100%,330px);justify-self:center;border:9px solid #0b120c;border-bottom:0;border-radius:40px 40px 0 0;overflow:hidden;height:500px;box-shadow:0 0 0 1px #ffffff40;background:#fff}
+.tel img{width:100%;height:auto}.tel.jos{display:flex;align-items:flex-end}
+.c1{background:var(--salvie)}.c2{background:var(--rosu);color:#fff}.c3{background:var(--galben);color:#17231a}.c4{background:var(--verde);color:#fff}
+.sec{padding-block:clamp(56px,7vw,96px)}
+.lista{display:grid;gap:0 48px;margin-top:28px}.lista div{padding-block:18px;border-top:1px solid var(--linie)}.lista p{color:var(--slab);margin-top:4px}
+.pasi{list-style:none;counter-reset:p;display:grid;gap:26px;margin-block:30px}.pasi li{counter-increment:p;display:grid;grid-template-columns:52px 1fr;gap:16px}
+.pasi li::before{content:counter(p);width:52px;height:52px;border-radius:50%;background:var(--galben);color:#17231a;display:grid;place-items:center;font-weight:800;font-size:23px;line-height:1}
+.inst{background:var(--noapte);color:#fff}.inst .ap{color:#cdd9c8;max-width:40em;margin-top:20px;font-size:16px}
+.reg{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:0 32px;margin-top:26px}
+.reg a{height:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:54px;padding-block:8px;border-bottom:1px solid var(--linie);text-decoration:none;font-weight:650;line-height:1.25}.reg a:hover{color:light-dark(#c4351d,#ffc93c)}.reg span{flex:none;color:var(--slab);font-weight:400;font-size:15px}
+.intro{color:var(--slab);max-width:42em;margin-top:14px}
+.sincer{background:var(--salvie)}.sincer p{max-width:42em;margin-top:14px}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+footer{font-size:15px;color:var(--slab);padding-block:32px 44px}footer p+p{margin-top:10px}footer a{display:inline-block;padding-block:4px}
+[hidden]{display:none!important}
+@media(max-width:480px){.erou .but{width:100%}}
+@media(min-width:700px){
+.erou{min-height:min(100svh,760px)}.erou picture{inset:0}.erou picture img{object-position:60% 50%}
+.erou::after{background:linear-gradient(75deg,#0b1a08fa 0,#0b1a08e6 36%,#0b1a0800 62%)}
+.mesaj{margin-block:auto;padding-block:20px 56px;max-width:520px}.erou .in{width:100%}.erou>.band:last-child{flex:1;display:flex}
+.camp .in{grid-template-columns:1fr 1fr;gap:6vw;padding-top:72px}.camp .tel{height:560px;width:350px}.camp .t{padding-bottom:72px}.camp:nth-of-type(odd) .tel{order:-1}
+.lista{grid-template-columns:1fr 1fr}.pasi{grid-template-columns:repeat(3,1fr);gap:36px}.pasi li{grid-template-columns:1fr;align-content:start}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="erou">
+<picture><source media="(min-width:700px)" srcset="img/pista-lat.webp"><img src="img/pista.webp" alt=""></picture>
+<div class="band"><div class="in sus"><img src="img/semn.png" alt="">Goviro<nav aria-label="Limba"><a lang="ro" href="./" title="Română" aria-current=page>RO</a><a lang="en" href="en/" title="English">EN</a><a lang="hu" href="hu/" title="Magyar">HU</a></nav></div></div>
+<div class="band"><div class="in"><div class="mesaj">
+<h1>Vezi pistele de biciclete și pornește la drum</h1><p>Goviro e o aplicație Android gratuită pentru bicicletă, alergare și mers, cu hărți din toată România care merg și fără internet.</p>
+<a class="but" data-apk href="https://github.com/RazvanR1/goviro#readme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.500l5 5 5-5M5 20h14"/></svg><span data-buton>Descarcă Goviro</span></a>
+<small>Pentru Android 8 sau mai nou. Nu merge pe iPhone.</small></div></div></div>
+</header>
+<main>
+<section class="band camp c1"><div class="in"><div class="t"><h2>Pistele din jurul tău, dintr-o privire</h2><p>Pistele sunt desenate cu albastru, peste străzi, parcuri și diguri. Scrii unde vrei să ajungi, iar Goviro caută drumul și te ghidează cu voce, viraj cu viraj.</p></div><div class="tel"><img src="img/harta-ro.webp" width="576" height="1181" alt="Harta orașului Satu Mare, cu pistele în albastru" loading="lazy"></div></div></section>
+<section class="band camp c2"><div class="in"><div class="t"><h2>Spui câți km, primești o tură</h2><p>Aplicația caută ture care te aduc înapoi de unde ai plecat. Se uită la vânt și la ploaie, apoi îți spune la ce oră și în ce direcție să pleci.</p></div><div class="tel jos"><img src="img/ture-ro.webp" width="576" height="1181" alt="Ture de 30 km, cu ora bună de plecare" loading="lazy"></div></div></section>
+<section class="band camp c3"><div class="in"><div class="t"><h2>Știi dinainte pe ce mergi</h2><p>Fiecare traseu arată câți km sunt pe pistă, pe drum liniștit, în trafic și pe pământ. Vezi și cât durează, și când te întorci.</p></div><div class="tel jos"><img src="img/traseu-ro.webp" width="576" height="1181" alt="Un traseu de 30 km, împărțit pe feluri de drum" loading="lazy"></div></div></section>
+<section class="band camp c4"><div class="in"><div class="t"><h2>Mergeți împreună, fără să vă pierdeți</h2><p>Faci un grup și trimiți codul prietenilor. Până la 20 de oameni se văd pe hartă cât merg, iar vocea spune cine a rămas în urmă. Aici ai nevoie de internet.</p></div><div class="tel"><img src="img/grup-ro.webp" width="576" height="1181" alt="Șase oameni într-o tură în grup, pe hartă" loading="lazy"></div></div></section>
+<section class="band camp c1"><div class="in"><div class="t"><h2>Tura ta, gata de trimis</h2><p>La sfârșit ai distanța, viteza, urcarea și pulsul, plus o imagine de trimis prietenilor. Poți ascunde locul de plecare, ca să nu se vadă unde stai.</p></div><div class="tel"><img src="img/imagine-ro.webp" width="576" height="1181" alt="Imaginea unei ture de 29,7 km" loading="lazy"></div></div></section>
+<section class="band sec"><div class="in"><h2>Ce mai știe</h2><div class="lista"><div><h3>Semne pentru probleme pe drum</h3><p>Pui pe hartă o groapă, un câine rău sau un drum în lucru, iar ceilalți sunt avertizați.</p></div><div><h3>Puls de la ceas sau centură</h3><p>Prin Bluetooth, de la ceasuri și centuri care transmit pulsul.</p></div><div><h3>Turele din alte aplicații</h3><p>Citește din Health Connect și din fișiere GPX, TCX și FIT.</p></div><div><h3>Prieteni și provocări</h3><p>Vă vedeți turele, dați „Bravo” și vă comparați pe segmente.</p></div><div><h3>Recorduri și formă</h3><p>Cei mai buni timpi, seria de săptămâni, trofee și km pe bicicletă sau pantofi.</p></div><div><h3>Alertă la căzătură</h3><p>Poate trimite un SMS cu locul tău unui om ales de tine. Nu simte orice căzătură și nu înlocuiește un apel la 112.</p></div><div><h3>Șase aspecte</h3><p>Pista, Faleza, Toamna, Oraș, Lavandă și Iarna, ziua și noaptea.</p></div><div><h3>Trei limbi</h3><p>Română, engleză și maghiară.</p></div></div></div></section>
+<section class="band sec inst" id="instalare"><div class="in"><h2>Cum o instalezi</h2><ol class="pasi"><li><div><h3>Descarcă fișierul</h3><p>Apasă butonul galben, direct de pe telefon.</p></div></li><li><div><h3>Dă voie la instalare</h3><p>Deschide fișierul din Descărcări. Dacă telefonul întreabă, permite browserului să instaleze aplicații.</p></div></li><li><div><h3>Apasă „Instalează”</h3><p>Pornește Goviro și dă-i voie la locație, ca să te vadă pe hartă.</p></div></li></ol>
+<a class="but" data-apk href="https://github.com/RazvanR1/goviro#readme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.500l5 5 5-5M5 20h14"/></svg><span data-buton>Descarcă Goviro</span></a>
+<p class="ap">Goviro nu e în Google Play, de aceea telefonul cere voie. Dacă o ai deja, instalează peste ea: turele și hărțile rămân. Aplicația te anunță când apare o versiune nouă.</p><p class="ap" data-nou hidden></p></div></section>
+<section class="band sec" id="harti"><div class="in"><h2>Hărți pentru toată țara</h2><p class="intro">Satu Mare și zona vecină din Ungaria sunt deja în aplicație. Pentru alt județ, descarcă harta de aici și adaug-o din „Eu”, „Mai mult”, „Aplicația”, „Hărți din toată România”. Nu dezarhiva fișierul.</p><ul class="reg"><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-maramures.zip">Maramureș și marginea din Ungaria<span>9 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-nord.zip">Cluj, Sălaj, Bistrița<span>15 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-vest.zip">Bihor<span>16 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-arad.zip">Arad<span>10 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-banat.zip">Timiș, Caraș-Severin<span>15 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-alba.zip">Alba, Hunedoara, Sibiu<span>17 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-brasov.zip">Brașov, Covasna<span>9 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-mures.zip">Mureș, Harghita<span>13 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-suceava.zip">Suceava, Botoșani<span>16 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-iasi.zip">Iași, Neamț<span>14 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-bacau.zip">Bacău, Vaslui<span>12 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-galati.zip">Galați, Brăila, Vrancea, Buzău<span>16 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-mare.zip">Constanța, Tulcea<span>14 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-bucuresti.zip">București, Ilfov, Călărași, Ialomița<span>16 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-ploiesti.zip">Prahova, Dâmbovița, Argeș<span>18 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-craiova.zip">Dolj, Olt<span>14 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-teleorman.zip">Teleorman, Giurgiu<span>10 MB</span></a></li><li><a href="https://github.com/RazvanR1/goviro/raw/main/harti/harta-valcea.zip">Vâlcea, Gorj, Mehedinți<span>15 MB</span></a></li></ul></div></section>
+<section class="band sec sincer"><div class="in"><h2>Goviro e la început</h2><p>Unele funcții au fost încercate puțin pe drum adevărat. Pe hartă pot lipsi piste sau pot fi greșite, așa că uită-te la drum și la semne înainte de ecran. Dacă ceva nu merge, spune-ne.</p><div class="act"><button class="but al" id="trimite" type="button">Trimite pagina unui prieten</button><a class="but st" style="background:var(--bg)" href="https://github.com/RazvanR1/goviro/issues">Spune ce nu merge</a></div></div></section>
+</main>
+<footer class="band"><div class="in"><p>Date de hartă © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, <a href="https://overturemaps.org/">Overture Maps Foundation</a>. Relief: Copernicus, USGS. Vremea: <a href="https://open-meteo.com/">Open-Meteo</a>.</p><p>Pozele sunt din aplicație. Tura, vremea și numele din ele sunt de probă.</p><p><a href="https://github.com/RazvanR1/goviro">GitHub</a> · <a href="https://buymeacoffee.com/razvanr1">Susține Goviro</a></p></div></footer>
+<script>
+{
+const L=document.documentElement.lang,Z='https://github.com/RazvanR1/goviro/raw/main/';
+for(const a of document.querySelectorAll('nav a'))a.onclick=()=>{try{localStorage.setItem('goviro-limba',a.lang)}catch{}};
+fetch('https://raw.githubusercontent.com/RazvanR1/goviro/main/versiune.json').then(r=>r.json()).then(v=>{
+if(!/^[\w.-]+\.apk$/.test(v.fisier))return;
+for(const a of document.querySelectorAll('[data-apk]'))a.href=Z+v.fisier;
+for(const s of document.querySelectorAll('[data-buton]'))s.textContent=`Descarcă Goviro # (@ MB)`.replace('#',v.nume).replace('@',v.mb);
+const n=v.nou?.[L],p=document.querySelector('[data-nou]');if(n){p.textContent=`Nou în #:`.replace('#',v.nume)+' '+n;p.hidden=false}
+}).catch(()=>{});
+const t=document.getElementById('trimite'),u=location.origin+location.pathname;
+t.onclick=async()=>{const vechi=t.textContent;if(navigator.share){try{await navigator.share({title:'Goviro',url:u})}catch{}return}
+try{await navigator.clipboard.writeText(u);t.textContent='Link copiat'}catch{t.textContent=u}setTimeout(()=>t.textContent=vechi,3000)};
+}
+</script>
+</body></html>
