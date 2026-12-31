@@ -1,11 +1,11 @@
 {
- "cod": 45,
- "nume": "5.2",
- "fisier": "goviro-5.2.apk",
+ "cod": 46,
+ "nume": "5.3",
+ "fisier": "goviro-5.3.apk",
  "mb": 20,
  "nou": {
-  "ro": "„Am pană”: pașii pentru schimbat camera sau pus un petic, și fără internet, plus cel mai apropiat service de biciclete, cu telefon și drum. „Plan până la 100 km”: ture pe săptămâni, care se potrivesc după cât mergi și cât timp ai.",
-  "en": "“I have a flat tyre”: steps to change the tube or patch it, even offline, plus the nearest bike shop with phone number and route. “Plan to ride 100 km”: weekly rides that adapt to how much you ride and the time you have.",
-  "hu": "„Defektet kaptam”: a belsőcsere és a foltozás lépései internet nélkül is, és a legközelebbi kerékpárszerviz telefonnal és útvonallal. „Terv 100 km-ig”: heti túrák, amelyek ahhoz igazodnak, mennyit tekersz és mennyi időd van."
+  "ro": "„Am pană” e acum la vedere: pe hartă, în meniu și la îndemână cât timp ești în tură cu bicicleta. În „Mai mult” se vede clar ce ține de categoria deschisă. Nou de la 5.2: cel mai apropiat service și planul până la 100 km.",
+  "en": "“I have a flat tyre” is now in plain sight: on the map, in the menu and within reach during a bike ride. In “More” it is clear what belongs to the open category. New since 5.2: the nearest bike shop and the plan to ride 100 km.",
+  "hu": "A „Defektet kaptam” most szem előtt van: a térképen, a menüben, és kerékpártúra közben is kéznél. A „Továbbiak” alatt jól látszik, mi tartozik a megnyitott csoporthoz. Az 5.2 óta új: a legközelebbi szerviz és a terv 100 km-ig."
  }
 }
