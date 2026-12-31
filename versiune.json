@@ -1,11 +1,11 @@
 {
- "cod": 42,
- "nume": "4.9",
- "fisier": "goviro-4.9.apk",
+ "cod": 43,
+ "nume": "5.0",
+ "fisier": "goviro-5.0.apk",
  "mb": 20,
  "nou": {
-  "ro": "Fără funcții noi, doar reparații. „Mai mult” are acum 7 grupuri scurte. Pagina „Ceas și puls” merge din nou, tura rămâne înregistrată și când telefonul e plin, iar Goviro lucrează mai puțin cu ecranul închis.",
-  "en": "No new features, only fixes. “More” now has 7 short groups. The “Watch and heart rate” page works again, your ride is kept even when the phone is full, and Goviro does less work with the screen off.",
-  "hu": "Nincs új funkció, csak javítások. A „Továbbiak” most 7 rövid csoportból áll. Az „Óra és pulzus” oldal újra működik, a túra akkor is megmarad, ha a telefon megtelt, és kikapcsolt képernyőnél a Goviro kevesebbet dolgozik."
+  "ro": "Tură în grup: până la 20 de oameni intră cu același cod, se văd pe hartă cât merg, iar vocea spune cine a rămas în urmă, și cu ecranul blocat.",
+  "en": "Group rides: up to 20 people join with the same code, see each other on the map while riding, and the voice says who has fallen behind, even with the screen locked.",
+  "hu": "Csoportos túra: legfeljebb 20 ember lép be ugyanazzal a kóddal, menet közben látják egymást a térképen, és a hang szól, ha valaki lemarad, zárolt képernyőnél is."
  }
 }
