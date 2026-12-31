@@ -54,7 +54,7 @@ footer{font-size:15px;color:var(--slab);padding-block:32px 44px}footer p+p{margi
 @media(min-width:700px){
 .erou{min-height:min(100svh,760px)}.erou picture{inset:0}.erou picture img{object-position:60% 50%}
 .erou::after{background:linear-gradient(75deg,#0b1a08fa 0,#0b1a08e6 36%,#0b1a0800 62%)}
-.mesaj{margin-block:auto;padding-block:20px 56px;max-width:520px}.erou .in{width:100%}.erou>.band:last-child{flex:1;display:flex}
+.mesaj{margin-block:auto;padding-block:20px 56px;max-width:min(520px,45vw)}.erou .in{width:100%}.erou>.band:last-child{flex:1;display:flex}
 .camp .in{grid-template-columns:1fr 1fr;gap:6vw;padding-top:72px}.camp .tel{height:560px;width:350px}.camp .t{padding-bottom:72px}.camp:nth-of-type(odd) .tel{order:-1}
 .lista{grid-template-columns:1fr 1fr}.pasi{grid-template-columns:repeat(3,1fr);gap:36px}.pasi li{grid-template-columns:1fr;align-content:start}
 }
@@ -88,7 +88,7 @@ footer{font-size:15px;color:var(--slab);padding-block:32px 44px}footer p+p{margi
 {
 const L=document.documentElement.lang,Z='https://github.com/RazvanR1/goviro/raw/main/';
 for(const a of document.querySelectorAll('nav a'))a.onclick=()=>{try{localStorage.setItem('goviro-limba',a.lang)}catch{}};
-fetch('https://raw.githubusercontent.com/RazvanR1/goviro/main/versiune.json').then(r=>r.json()).then(v=>{
+fetch('https://raw.githubusercontent.com/RazvanR1/goviro/main/versiune.json?t='+Math.floor(Date.now()/6e4)).then(r=>r.json()).then(v=>{
 if(!/^[\w.-]+\.apk$/.test(v.fisier))return;
 for(const a of document.querySelectorAll('[data-apk]'))a.href=Z+v.fisier;
 for(const s of document.querySelectorAll('[data-buton]'))s.textContent=`Download Goviro # (@ MB)`.replace('#',v.nume).replace('@',v.mb);
