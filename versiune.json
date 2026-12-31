@@ -1,11 +1,11 @@
 {
- "cod": 47,
- "nume": "5.4",
- "fisier": "goviro-5.4.apk",
+ "cod": 49,
+ "nume": "5.6",
+ "fisier": "goviro-5.6.apk",
  "mb": 20,
  "nou": {
-  "ro": "Excursii de mai multe zile: alegi unde vrei să ajungi și în câte zile, iar aplicația împarte drumul și îți arată unde poți dormi, bea apă și mânca. O găsești la „Hartă”, „Unde merg”. Merge fără internet.",
-  "en": "Multi-day trips: choose where you want to go and in how many days, and the app splits the route and shows where you can sleep, get water and eat. You'll find it under “Map”, in the destinations tab. Works offline.",
-  "hu": "Többnapos túrák: kiválasztod, hová és hány nap alatt szeretnél eljutni, az alkalmazás pedig felosztja az utat, és megmutatja, hol alhatsz, ihatsz és ehetsz. A „Térkép” oldalon, az úti céloknál találod. Internet nélkül is működik."
+  "ro": "Reparat: notificările de la prieteni și anunțul de versiune nouă ar trebui să vină și cu aplicația închisă, pe Android 14 sau mai nou. Mesajul „s-a oprit și a pornit din nou” apare doar când aplicația chiar s-a oprit în fața ta. Înainte de Prieteni, accepți câteva reguli simple.",
+  "en": "Fixed: notifications from friends and about new versions should now arrive with the app closed on Android 14 or newer. The “stopped and started again” message appears only when the app really stopped in front of you. Before using Friends, you accept a few simple rules.",
+  "hu": "Javítva: Android 14-től a barátok értesítései és az új verzióról szóló üzenet bezárt alkalmazásnál is meg kell, hogy érkezzenek. A leállásról szóló üzenet csak akkor jelenik meg, ha az alkalmazás tényleg a szemed előtt állt le. A Barátok használata előtt elfogadsz néhány egyszerű szabályt."
  }
 }
