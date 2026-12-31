@@ -1,11 +1,11 @@
 {
- "cod": 43,
- "nume": "5.0",
- "fisier": "goviro-5.0.apk",
+ "cod": 44,
+ "nume": "5.1",
+ "fisier": "goviro-5.1.apk",
  "mb": 20,
  "nou": {
-  "ro": "Tură în grup: până la 20 de oameni intră cu același cod, se văd pe hartă cât merg, iar vocea spune cine a rămas în urmă, și cu ecranul blocat.",
-  "en": "Group rides: up to 20 people join with the same code, see each other on the map while riding, and the voice says who has fallen behind, even with the screen locked.",
-  "hu": "Csoportos túra: legfeljebb 20 ember lép be ugyanazzal a kóddal, menet közben látják egymást a térképen, és a hang szól, ha valaki lemarad, zárolt képernyőnél is."
+  "ro": "Mesaje în tura în grup: butoane gata scrise, ca „Așteptați-mă” sau „Am pană”, ori text scris de tine. Vocea le citește celorlalți, și cu ecranul blocat. Tura după vânt spune acum și de câțiva stropi.",
+  "en": "Messages in group rides: ready-made buttons such as “Wait for me” or “I have a flat tyre”, or your own text. The voice reads them to the others, even with the screen locked. The wind-based ride now also mentions a few drops of rain.",
+  "hu": "Üzenetek a csoportos túrában: kész gombok, például „Várjatok meg” vagy „Defektet kaptam”, vagy saját szöveg. A hang felolvassa a többieknek, zárolt képernyőnél is. A szél szerinti túra már a néhány csepp esőt is jelzi."
  }
 }
