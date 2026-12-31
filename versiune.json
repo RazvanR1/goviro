@@ -1,11 +1,11 @@
 {
- "cod": 46,
- "nume": "5.3",
- "fisier": "goviro-5.3.apk",
+ "cod": 47,
+ "nume": "5.4",
+ "fisier": "goviro-5.4.apk",
  "mb": 20,
  "nou": {
-  "ro": "„Am pană” e acum la vedere: pe hartă, în meniu și la îndemână cât timp ești în tură cu bicicleta. În „Mai mult” se vede clar ce ține de categoria deschisă. Nou de la 5.2: cel mai apropiat service și planul până la 100 km.",
-  "en": "“I have a flat tyre” is now in plain sight: on the map, in the menu and within reach during a bike ride. In “More” it is clear what belongs to the open category. New since 5.2: the nearest bike shop and the plan to ride 100 km.",
-  "hu": "A „Defektet kaptam” most szem előtt van: a térképen, a menüben, és kerékpártúra közben is kéznél. A „Továbbiak” alatt jól látszik, mi tartozik a megnyitott csoporthoz. Az 5.2 óta új: a legközelebbi szerviz és a terv 100 km-ig."
+  "ro": "Excursii de mai multe zile: alegi unde vrei să ajungi și în câte zile, iar aplicația împarte drumul și îți arată unde poți dormi, bea apă și mânca. O găsești la „Hartă”, „Unde merg”. Merge fără internet.",
+  "en": "Multi-day trips: choose where you want to go and in how many days, and the app splits the route and shows where you can sleep, get water and eat. You'll find it under “Map”, in the destinations tab. Works offline.",
+  "hu": "Többnapos túrák: kiválasztod, hová és hány nap alatt szeretnél eljutni, az alkalmazás pedig felosztja az utat, és megmutatja, hol alhatsz, ihatsz és ehetsz. A „Térkép” oldalon, az úti céloknál találod. Internet nélkül is működik."
  }
 }
