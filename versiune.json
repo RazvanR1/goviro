@@ -1,11 +1,11 @@
 {
- "cod": 49,
- "nume": "5.6",
- "fisier": "goviro-5.6.apk",
+ "cod": 50,
+ "nume": "5.7",
+ "fisier": "goviro-5.7.apk",
  "mb": 20,
  "nou": {
-  "ro": "Reparat: notificările de la prieteni și anunțul de versiune nouă ar trebui să vină și cu aplicația închisă, pe Android 14 sau mai nou. Mesajul „s-a oprit și a pornit din nou” apare doar când aplicația chiar s-a oprit în fața ta. Înainte de Prieteni, accepți câteva reguli simple.",
-  "en": "Fixed: notifications from friends and about new versions should now arrive with the app closed on Android 14 or newer. The “stopped and started again” message appears only when the app really stopped in front of you. Before using Friends, you accept a few simple rules.",
-  "hu": "Javítva: Android 14-től a barátok értesítései és az új verzióról szóló üzenet bezárt alkalmazásnál is meg kell, hogy érkezzenek. A leállásról szóló üzenet csak akkor jelenik meg, ha az alkalmazás tényleg a szemed előtt állt le. A Barátok használata előtt elfogadsz néhány egyszerű szabályt."
+  "ro": "În „Eu”, „Mai mult” găsești acum ce date folosește Goviro, cum le ștergi și regulile. Din 5.6: notificările ar trebui să vină și cu aplicația închisă, pe Android 14 sau mai nou.",
+  "en": "Under “Me”, “More” you can now read what data Goviro uses, how to delete it, and the rules. From 5.6: notifications should now arrive with the app closed on Android 14 or newer.",
+  "hu": "Az „Én”, „Továbbiak” alatt most elolvashatod, milyen adatokat használ a Goviro, hogyan törölheted őket, és mik a szabályok. Az 5.6-ból: Android 14-től az értesítéseknek bezárt alkalmazásnál is meg kell érkezniük."
  }
 }
