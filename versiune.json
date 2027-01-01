@@ -1,11 +1,11 @@
 {
- "cod": 50,
- "nume": "5.7",
- "fisier": "goviro-5.7.apk",
+ "cod": 51,
+ "nume": "5.8",
+ "fisier": "goviro-5.8.apk",
  "mb": 20,
  "nou": {
-  "ro": "În „Eu”, „Mai mult” găsești acum ce date folosește Goviro, cum le ștergi și regulile. Din 5.6: notificările ar trebui să vină și cu aplicația închisă, pe Android 14 sau mai nou.",
-  "en": "Under “Me”, “More” you can now read what data Goviro uses, how to delete it, and the rules. From 5.6: notifications should now arrive with the app closed on Android 14 or newer.",
-  "hu": "Az „Én”, „Továbbiak” alatt most elolvashatod, milyen adatokat használ a Goviro, hogyan törölheted őket, és mik a szabályok. Az 5.6-ból: Android 14-től az értesítéseknek bezárt alkalmazásnál is meg kell érkezniük."
+  "ro": "Nou: „Trimite o părere”, pe prima pagină și în „Eu”, „Mai mult”. Scrii ce nu merge sau ce ai vrea în plus, iar mesajul pleacă din emailul tău, după ce îl vezi.",
+  "en": "New: “Send feedback”, on the first page and under “Me”, “More”. Write what’s broken or what you’d like added. The message goes from your own email, after you’ve seen it.",
+  "hu": "Új: „Visszajelzés küldése” a kezdőlapon és az „Én”, „Továbbiak” alatt. Írd meg, mi nem működik, vagy mit szeretnél még. Az üzenet a saját e-mailedből megy el, miután láttad."
  }
 }
