@@ -1,11 +1,11 @@
 {
- "cod": 51,
- "nume": "5.8",
- "fisier": "goviro-5.8.apk",
+ "cod": 52,
+ "nume": "5.9",
+ "fisier": "goviro-5.9.apk",
  "mb": 20,
  "nou": {
-  "ro": "Nou: „Trimite o părere”, pe prima pagină și în „Eu”, „Mai mult”. Scrii ce nu merge sau ce ai vrea în plus, iar mesajul pleacă din emailul tău, după ce îl vezi.",
-  "en": "New: “Send feedback”, on the first page and under “Me”, “More”. Write what’s broken or what you’d like added. The message goes from your own email, after you’ve seen it.",
-  "hu": "Új: „Visszajelzés küldése” a kezdőlapon és az „Én”, „Továbbiak” alatt. Írd meg, mi nem működik, vagy mit szeretnél még. Az üzenet a saját e-mailedből megy el, miután láttad."
+  "ro": "„Trimite o părere” pleacă acum direct din aplicație, fără să deschidă emailul. Îți pui adresa doar dacă vrei răspuns. O găsești pe prima pagină și în „Eu”, „Mai mult”.",
+  "en": "“Send feedback” now goes straight from the app, without opening your email. Add your address only if you want a reply. It’s on the first page and under “Me”, “More”.",
+  "hu": "A „Visszajelzés küldése” mostantól közvetlenül az alkalmazásból megy, az e-mail megnyitása nélkül. A címedet csak akkor add meg, ha választ szeretnél. A kezdőlapon és az „Én”, „Továbbiak” alatt találod."
  }
 }
